@@ -101,7 +101,6 @@ html[lang="bn"] h1,html[lang="bn"] h2,html[lang="bn"] h3,html[lang="bn"] h4{font
 .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .nav-cta{display:none}
 
-/* ═══ AD BANNER ═══ */
 .ad-banner{background:linear-gradient(135deg,#f0f5ff,#e8eefc);padding:14px 0;text-align:center}
 .ad-banner a{display:block;max-width:1080px;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 12px 32px -12px rgba(8,26,58,.28);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .ad-banner a:hover{transform:translateY(-2px);box-shadow:0 18px 44px -14px rgba(8,26,58,.35)}
@@ -252,13 +251,11 @@ html[lang="bn"] .offer-card h2{line-height:1.4}
 .plan li.off{color:#98a2b3}
 .plan li.off .chk{background:rgba(152,162,179,.14);color:#98a2b3}
 
-/* ═══ PAYMENT — STEP LABELS ═══ */
 .pay-step-label{display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:700;color:var(--navy);margin-bottom:16px;letter-spacing:-.01em}
 .pay-step-label .n{width:30px;height:30px;flex:0 0 30px;border-radius:50%;background:linear-gradient(160deg,#4d84ff,#1d4ed8);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;box-shadow:0 6px 16px -4px rgba(29,78,216,.6)}
 .pay-step-label.on-dark{color:#fff}
 .pay-step-label.on-dark .n{background:linear-gradient(160deg,#ffd977,#f0a825);color:#3a2600;box-shadow:0 6px 16px -4px rgba(240,168,37,.6)}
 
-/* ═══ PAYMENT — SUBJECT SELECTOR ═══ */
 .pay-selector{margin-top:40px;padding:28px;border-radius:var(--r-xl);background:rgba(255,255,255,.78);backdrop-filter:blur(30px) saturate(190%);-webkit-backdrop-filter:blur(30px) saturate(190%);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 2px 4px rgba(16,24,40,.04),0 16px 44px -16px rgba(8,26,58,.2)}
 .picks-horizontal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
 .pay-selector .total-bar{margin:0}
@@ -311,7 +308,6 @@ html[lang="bn"] .offer-card h2{line-height:1.4}
 .after-contact.mail{border-color:rgba(240,168,37,.35)}
 .after-contact.mail svg{color:#ffd977}
 
-/* ═══ DOWNLOAD / PASSWORD ═══ */
 .drive-card{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:48px;background:radial-gradient(700px 420px at 88% -4%,rgba(255,200,77,.18),transparent 62%),radial-gradient(620px 420px at 0% 104%,rgba(58,166,232,.2),transparent 62%),linear-gradient(140deg,#081a3a,#0f2b57 55%,#1a2f6e);color:#fff;box-shadow:0 36px 84px -24px rgba(8,26,58,.5)}
 .drive-card::before{content:'';position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(circle at 70% 40%,#000 10%,transparent 74%);-webkit-mask-image:radial-gradient(circle at 70% 40%,#000 10%,transparent 74%)}
 .drive-card>*{position:relative}
@@ -324,20 +320,34 @@ html[lang="bn"] .drive-card h2{line-height:1.4}
 .drive-perks li{display:flex;align-items:flex-start;gap:10px;font-size:.88rem;color:#cdd9f0;line-height:1.6}
 .drive-perks li .chk{flex:0 0 18px;width:18px;height:18px;border-radius:50%;margin-top:2px;display:grid;place-items:center;font-size:.6rem;font-weight:800;background:rgba(94,232,155,.18);color:#5ee89b}
 .drive-actions{display:flex;gap:12px;flex-wrap:wrap}
-.drive-mock{background:rgba(255,255,255,.08);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 18px 44px -14px rgba(0,0,0,.4)}
-.drive-mock .dm-head{display:flex;align-items:center;gap:10px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.12)}
-.drive-mock .dm-head .dm-ico{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(160deg,#eaf1ff,#dbe6ff);font-size:1rem}
-.drive-mock .dm-head b{color:#fff;font-size:.9rem;letter-spacing:-.01em}
-.drive-mock .dm-head small{display:block;color:#8fa8ce;font-size:.7rem;font-weight:500}
-.drive-mock .dm-folders{display:grid;gap:10px}
-.dm-folder{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.06);font-size:.82rem;color:#cdd9f0}
-.dm-folder .dm-fico{font-size:.95rem}
-.dm-folder b{color:#fff;font-weight:600}
-.dm-folder small{color:#8fa8ce;font-size:.72rem;margin-left:auto}
-.dm-locked{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(240,168,37,.12);border:1px solid rgba(240,168,37,.28);font-size:.78rem;color:#ffd977;display:flex;align-items:center;gap:8px}
-.dm-locked svg{flex:0 0 14px;width:14px;height:14px}
 
-/* ═══ STEPS ═══ */
+.drive-subjects{display:grid;gap:12px}
+.drive-subject{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;transition:.25s var(--ease);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.drive-subject:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.3)}
+.ds-head{display:flex;align-items:center;gap:10px}
+.ds-ico{width:34px;height:34px;flex:0 0 34px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(160deg,#eaf1ff,#dbe6ff);font-size:1rem}
+.ds-info{flex:1;min-width:0}
+.ds-info b{display:block;color:#fff;font-size:.9rem;line-height:1.3;letter-spacing:-.01em}
+.ds-info small{display:block;color:#8fa8ce;font-size:.7rem;margin-top:2px}
+.ds-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 14px;border-radius:10px;background:linear-gradient(180deg,#3aa6e8,#1878b8);color:#fff;font-size:.82rem;font-weight:700;border:none;cursor:pointer;transition:.25s var(--ease);text-decoration:none;width:100%;min-height:44px;-webkit-tap-highlight-color:transparent}
+.ds-btn:hover{background:linear-gradient(180deg,#4db5ec,#1a83c7);transform:translateY(-1px)}
+.ds-btn:active{transform:scale(.97)}
+.ds-btn svg{flex:0 0 14px}
+
+/* ═══ TELEGRAM PASSWORD PROMPT ═══ */
+.tg-prompt{position:fixed;left:50%;bottom:24px;transform:translate(-50%,180%);z-index:1100;width:min(480px,calc(100vw - 28px));transition:transform .45s var(--ease);pointer-events:none}
+.tg-prompt.show{transform:translate(-50%,0);pointer-events:auto}
+.tg-prompt-inner{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,#081a3a,#0f2b57);border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 20px 50px -12px rgba(0,0,0,.55);color:#fff;position:relative}
+.tg-prompt-ico{width:38px;height:38px;flex:0 0 38px;border-radius:10px;display:grid;place-items:center;background:rgba(255,217,119,.15);font-size:1.1rem;border:1px solid rgba(255,217,119,.3)}
+.tg-prompt-txt{flex:1;min-width:0}
+.tg-prompt-txt b{display:block;font-size:.84rem;color:#fff;line-height:1.3;letter-spacing:-.01em}
+.tg-prompt-txt small{display:block;font-size:.7rem;color:#a9bee0;margin-top:2px;line-height:1.4}
+.tg-prompt-btn{padding:9px 14px;border-radius:100px;background:linear-gradient(180deg,#3aa6e8,#1878b8);color:#fff;font-size:.78rem;font-weight:700;white-space:nowrap;flex-shrink:0;text-decoration:none;min-height:40px;display:flex;align-items:center;justify-content:center;gap:6px;transition:.25s var(--ease)}
+.tg-prompt-btn:hover{background:linear-gradient(180deg,#4db5ec,#1a83c7);transform:translateY(-1px)}
+.tg-prompt-btn svg{flex:0 0 14px;width:14px;height:14px}
+.tg-prompt-close{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:1.1rem;flex-shrink:0;line-height:1;display:grid;place-items:center;cursor:pointer;border:none;transition:.2s}
+.tg-prompt-close:hover{background:rgba(255,255,255,.2)}
+
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
 .step{position:relative;padding:36px 26px 30px;border-radius:var(--r-lg);background:rgba(255,255,255,.7);backdrop-filter:blur(26px) saturate(180%);-webkit-backdrop-filter:blur(26px) saturate(180%);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 12px 36px -14px rgba(8,26,58,.18);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .step:hover{transform:translateY(-6px);box-shadow:inset 0 1px 0 #fff,0 24px 56px -18px rgba(8,26,58,.26)}
@@ -348,7 +358,6 @@ html[lang="bn"] .drive-card h2{line-height:1.4}
 .step h4{font-size:1rem;margin-bottom:8px}
 .step p{font-size:.85rem;color:var(--ink-2);line-height:1.65}
 
-/* ═══ ORDER FORM ═══ */
 .order{display:grid;grid-template-columns:1fr 1.06fr;margin-top:56px;border-radius:var(--r-xl);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 36px 88px -28px rgba(8,26,58,.3)}
 .order-left{position:relative;overflow:hidden;padding:46px 40px;color:#fff;background:radial-gradient(600px 340px at 90% 110%,rgba(100,140,255,.35),transparent 62%),linear-gradient(158deg,#081a3a,#0f2b57 52%,#1a2f6e)}
 .order-left::before{content:'';position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(circle at 65% 45%,#000 10%,transparent 72%);-webkit-mask-image:radial-gradient(circle at 65% 45%,#000 10%,transparent 72%)}
@@ -434,7 +443,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
 .f-bottom a:hover{color:#ffd977}
 .tnc{font-size:.68rem;color:#6b7f9e;letter-spacing:.02em;line-height:1.6}
 
-/* ═══ DIRECT TELEGRAM FAB ═══ */
 .chat-widget{position:fixed;right:20px;bottom:20px;z-index:960}
 .chat-fab{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;position:relative;background:linear-gradient(180deg,#3aa6e8,#1878b8);border:1px solid rgba(160,220,255,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 8px rgba(0,40,80,.3),0 14px 34px -8px rgba(24,120,184,.6);transition:transform .35s var(--ease);-webkit-tap-highlight-color:transparent}
 .chat-fab::after{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid rgba(58,166,232,.5);animation:waRing 2.4s ease-out infinite;pointer-events:none}
@@ -450,7 +458,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 
-/* ═══ RESPONSIVE — TABLET ═══ */
 @media (max-width:1080px){
   .hero-grid{grid-template-columns:1fr;gap:56px}
   .hero-visual{min-height:470px;max-width:560px}
@@ -481,9 +488,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .drive-card{padding:36px 26px}
 }
 
-/* ═══ RESPONSIVE — MOBILE (MAIN OPTIMIZATION) ═══ */
 @media (max-width:680px){
-  /* ⚡ PERFORMANCE — remove heavy effects on mobile */
   body::after{display:none}
   .glass,.trust-card,.plan,.step,.nav,.nav-menu,.pay-selector,.lang-switch{backdrop-filter:none;-webkit-backdrop-filter:none}
   .nav{background:rgba(255,255,255,.97)}
@@ -492,12 +497,11 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .pay-selector{background:rgba(255,255,255,.96)}
   .btn{backdrop-filter:none;-webkit-backdrop-filter:none}
   .hv-chip,.badge-pill{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,255,255,.94)}
+  .drive-subject{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,255,255,.1)}
 
-  /* ⚡ SMOOTH SCROLL */
   html{scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
   *{-webkit-tap-highlight-color:transparent}
 
-  /* ⚡ LAYOUT */
   .section{padding:56px 0}.section-tight{padding:40px 0}
   .hero{padding:40px 0 72px}
   .hero-visual{min-height:380px;max-width:none}
@@ -510,13 +514,11 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .hv-chip .ico{width:32px;height:32px;flex:0 0 32px;font-size:.95rem}
   .hv-chip.c3{display:none}
 
-  /* ⚡ TYPOGRAPHY */
   .hero h1{font-size:1.72rem;line-height:1.22;letter-spacing:-.018em}
   .h-sec{font-size:1.55rem;line-height:1.25}
   .sub-sec{font-size:.94rem;line-height:1.65}
   .offer-card h2{font-size:1.4rem;line-height:1.3}
 
-  /* ⚡ GRIDS → single column */
   .grid-3{grid-template-columns:1fr;gap:20px;margin-top:40px}
   .tgrid{grid-template-columns:1fr;gap:20px}
   .steps{grid-template-columns:1fr;gap:16px;margin-top:40px}
@@ -524,24 +526,20 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .download-grid{gap:20px;margin-top:40px}
   .pay-wrap{gap:20px;margin-top:20px}
 
-  /* ⚡ SPACING */
   .container{padding-inline:16px}
   .offer-band{padding:56px 0 0}
   .offer-card{padding:32px 22px;border-radius:24px}
   .offer-points{gap:10px 16px;margin-bottom:22px}
   .offer-actions .btn{flex:1;min-width:140px}
 
-  /* ⚡ TOUCH TARGETS */
   .btn{padding:14px 22px;font-size:.92rem;min-height:50px}
   .btn-lg{padding:16px 24px;font-size:.97rem;min-height:54px}
   .subject-foot .btn{padding:11px 18px;font-size:.85rem;min-height:46px}
 
-  /* ⚡ TOPBAR */
   .topbar{font-size:.72rem;line-height:1.6;padding:8px 10px}
   .topbar .dot{margin:0 4px}
   .topbar .offer-flash{font-size:.68rem;padding:1px 8px;margin-inline:3px}
 
-  /* ⚡ NAVBAR */
   .nav-inner{height:64px;gap:12px}
   .brand-mark{width:38px;height:38px;flex:0 0 38px}
   .brand-txt b{font-size:.92rem}
@@ -551,13 +549,11 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .lang-switch button{font-size:.7rem;padding:5px 0}
   .burger{width:42px;height:42px}
 
-  /* ⚡ AD BANNER */
   .ad-banner{padding:10px 0}
   .ad-banner a{border-radius:12px}
   .ad-banner img{border-radius:12px}
   .ad-banner .ad-tag{font-size:.56rem;margin-bottom:4px}
 
-  /* ⚡ HERO */
   .badge-pill{font-size:.72rem;padding:6px 14px;margin-bottom:14px}
   .offer-flag{font-size:.72rem;padding:6px 12px;margin-bottom:16px}
   .hero-lead{font-size:.94rem;margin-bottom:22px;line-height:1.65}
@@ -566,7 +562,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .hero-points{gap:10px 16px}
   .hero-points li{font-size:.8rem}
 
-  /* ⚡ TRUST */
   .trust{margin-top:-38px}
   .trust-card{padding:18px;grid-template-columns:1fr;gap:14px;text-align:center}
   .trust-crest{width:52px;height:52px;margin:0 auto}
@@ -577,7 +572,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .trust-stats b{font-size:1.05rem}
   .trust-stats small{font-size:.62rem}
 
-  /* ⚡ SUBJECT CARDS */
   .subject-body{padding:20px 18px 22px}
   .subject-body h3{font-size:1.15rem}
   .subject-body .tagline{font-size:.78rem;margin-bottom:14px}
@@ -585,7 +579,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .subject-body li{font-size:.82rem;padding-left:22px}
   .subject-img{height:150px}
 
-  /* ⚡ DOWNLOAD / PREVIEW */
   .preview-card,.answers-card{padding:22px 18px}
   .preview-head{gap:10px;padding-bottom:16px;margin-bottom:16px}
   .preview-ico{width:40px;height:40px;flex:0 0 40px;font-size:1.1rem}
@@ -597,14 +590,12 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .answers-price b{font-size:1.9rem}
   .pdf-mock{margin-bottom:16px}
 
-  /* ⚡ PRICING */
   .plan{padding:28px 22px;border-radius:24px}
   .plan .amount b{font-size:2.2rem}
   .plan ul{gap:10px}
   .plan li{font-size:.82rem}
   .ribbon{font-size:.62rem;padding:6px 14px}
 
-  /* ═══ PAYMENT SECTION ═══ */
   .pay-selector{padding:22px 18px;border-radius:24px;margin-top:32px}
   .pay-step-label{font-size:.88rem;margin-bottom:12px}
   .pay-step-label .n{width:28px;height:28px;flex:0 0 28px;font-size:.78rem}
@@ -634,24 +625,24 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .after-step .t{font-size:.82rem}
   .after-contact{padding:12px 14px;font-size:.8rem;min-height:50px}
 
-  /* ═══ DRIVE / PASSWORD ═══ */
   .drive-card{padding:28px 20px;border-radius:24px}
   .drive-card h2{font-size:1.32rem}
   .drive-card p{font-size:.85rem;line-height:1.65}
   .drive-perks li{font-size:.82rem}
   .drive-actions{gap:10px}
   .drive-actions .btn{flex:1;min-width:140px}
-  .drive-mock{padding:16px}
-  .dm-folder{font-size:.76rem;padding:8px 10px}
-  .dm-folder small{font-size:.66rem}
+  .drive-subjects{gap:10px}
+  .drive-subject{padding:12px}
+  .ds-ico{width:30px;height:30px;flex:0 0 30px;font-size:.9rem}
+  .ds-info b{font-size:.85rem}
+  .ds-info small{font-size:.66rem}
+  .ds-btn{font-size:.78rem;min-height:46px;padding:11px 12px}
 
-  /* ═══ STEPS ═══ */
   .step{padding:24px 20px;border-radius:22px}
   .step-num{width:44px;height:44px;margin-bottom:14px;font-size:1rem;border-radius:12px}
   .step h4{font-size:.94rem;margin-bottom:6px}
   .step p{font-size:.82rem}
 
-  /* ═══ ORDER FORM ═══ */
   .order{margin-top:40px;border-radius:24px}
   .order-left,.order-right{padding:28px 20px}
   .order-left h3{font-size:1.15rem}
@@ -669,20 +660,17 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .total-bar .amt{font-size:1.2rem}
   .form-note{font-size:.7rem;margin-top:12px}
 
-  /* ═══ FAQ ═══ */
   .faq{margin-top:32px;gap:10px}
   .faq-q{padding:16px 18px;font-size:.88rem;min-height:60px;gap:14px}
   .faq-q .ico{flex:0 0 24px;width:24px;height:24px}
   .faq-a p{padding:0 18px 18px;font-size:.82rem;max-width:100%}
 
-  /* ═══ CTA ═══ */
   .cta{padding:36px 22px;border-radius:24px}
   .cta h2{font-size:1.28rem}
   .cta p{font-size:.86rem;margin-bottom:22px}
   .cta-btns{gap:10px}
   .cta-btns .btn{flex:1;min-width:140px}
 
-  /* ═══ FOOTER ═══ */
   footer{margin-top:64px;padding-top:48px}
   .f-grid{grid-template-columns:1fr;gap:28px;padding-bottom:32px}
   footer h5{font-size:.76rem;margin-bottom:14px}
@@ -690,15 +678,20 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   .f-brand b{font-size:.94rem}
   .f-bottom{justify-content:center;text-align:center;padding:18px 0;font-size:.72rem;gap:10px}
 
-  /* ═══ FAB ═══ */
   .chat-widget{right:14px;bottom:14px}
   .chat-fab{width:56px;height:56px}
   .chat-fab svg{width:24px;height:24px}
 
-  /* ═══ TOAST ═══ */
   .toast{font-size:.78rem;padding:12px 18px;bottom:22px}
 
-  /* ═══ ADS & IMAGES ═══ */
+  .tg-prompt{bottom:16px}
+  .tg-prompt-inner{flex-wrap:wrap;position:relative;padding:12px 44px 12px 14px;gap:10px}
+  .tg-prompt-txt{flex:1 1 auto}
+  .tg-prompt-txt b{font-size:.8rem}
+  .tg-prompt-txt small{font-size:.68rem}
+  .tg-prompt-btn{flex:1 1 100%;min-height:44px;font-size:.82rem;padding:11px 14px}
+  .tg-prompt-close{position:absolute;top:8px;right:8px;width:26px;height:26px}
+
   img{max-width:100%;height:auto}
 }
 
@@ -719,7 +712,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
 </head>
 <body>
 
-<!-- SVG SPRITE -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="gBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4d84ff"/><stop offset="1" stop-color="#1637a8"/></linearGradient>
@@ -759,7 +751,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </defs>
 </svg>
 
-<!-- TOP BAR -->
 <div class="topbar">
   <span class="offer-flash">🎁 <span data-en="1 subject questions FREE" data-bn="১ বিষয়ের প্রশ্ন ফ্রি">1 subject questions FREE</span></span>
   <span data-en="Barasat University · 5th Semester <b>Minor / General</b>" data-bn="বরাসাত বিশ্ববিদ্যালয় · ৫ম সেমিস্টার <b>মাইনর / জেনারেল</b>">Barasat University · 5th Semester <b>Minor / General</b></span>
@@ -769,7 +760,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   <a href="mailto:wbexams@proton.me">wbexams@proton.me</a>
 </div>
 
-<!-- NAVBAR -->
 <header class="nav" id="navbar">
   <div class="container nav-inner">
     <a href="#home" class="brand" aria-label="WB Exam Suggestion">
@@ -799,7 +789,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </header>
 
-<!-- AD BANNER -->
 <section class="ad-banner" id="ad">
   <div class="container">
     <span class="ad-tag" data-en="Sponsored" data-bn="স্পনসরড">Sponsored</span>
@@ -810,7 +799,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- HERO -->
 <section class="hero" id="home">
   <div class="container hero-grid">
     <div class="hero-copy">
@@ -842,7 +830,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- TRUST STRIP -->
 <div class="trust">
   <div class="container">
     <div class="trust-card glass">
@@ -860,7 +847,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </div>
 
-<!-- OFFER BAND -->
 <section class="offer-band">
   <div class="container">
     <div class="offer-card reveal">
@@ -880,7 +866,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- SUBJECTS -->
 <section class="section" id="subjects">
   <div class="container">
     <div class="center reveal">
@@ -954,13 +939,12 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- FREE SAMPLE -->
 <section class="section bg-paper" id="download">
   <div class="container">
     <div class="center reveal">
       <span class="eyebrow gold" data-en="Free sample" data-bn="ফ্রি নমুনা">Free sample</span>
       <h2 class="h-sec" data-en="Free questions &amp; ready answers" data-bn="ফ্রি প্রশ্ন ও রেডি উত্তর">Free questions &amp; ready answers</h2>
-      <p class="sub-sec" data-en="Preview one subject's question bank for free. The full pack — 100% common — is a password-protected PDF." data-bn="১টি বিষয়ের প্রশ্ন ব্যাংক ফ্রি দেখুন। সম্পূর্ণ প্যাক — ১০০% কমন — পাসওয়ার্ড-সুরক্ষিত PDF।">Preview one subject's question bank for free. The full pack — <b>100% common</b> — is a password-protected PDF.</p>
+      <p class="sub-sec" data-en="Preview one subject's question bank for free. The full pack — 100% common — is a password-protected PDF on Google Drive." data-bn="১টি বিষয়ের প্রশ্ন ব্যাংক ফ্রি দেখুন। সম্পূর্ণ প্যাক — ১০০% কমন — Google Drive-এ পাসওয়ার্ড-সুরক্ষিত PDF।">Preview one subject's question bank for free. The full pack — <b>100% common</b> — is a password-protected PDF on Google Drive.</p>
     </div>
     <div class="download-grid">
       <div class="preview-card reveal">
@@ -1021,7 +1005,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- PRICING -->
 <section class="section" id="pricing">
   <div class="container">
     <div class="center reveal">
@@ -1077,7 +1060,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- PAYMENT + SUBJECT SELECTOR -->
 <section class="section bg-paper" id="pay">
   <div class="container">
     <div class="center reveal">
@@ -1086,7 +1068,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
       <p class="sub-sec" data-en="Choose your subjects first. The amount is auto-filled in the UPI apps. After payment, send the screenshot to Telegram or email — we'll send the password." data-bn="আগে আপনার বিষয় বাছুন। UPI অ্যাপে অ্যামাউন্ট স্বয়ংক্রিয়ভাবে বসবে। পেমেন্টের পর স্ক্রিনশট Telegram বা ইমেলে পাঠান — পাসওয়ার্ড পাঠাব।">Choose your subjects first. The amount is auto-filled in the UPI apps. After payment, send the screenshot to Telegram or email — we'll send the password.</p>
     </div>
 
-    <!-- STEP 1 — SUBJECT SELECTOR -->
     <div class="pay-selector reveal">
       <div class="pay-step-label">
         <span class="n">1</span>
@@ -1113,7 +1094,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
       <p class="pay-hint" data-en="This amount is used in the UPI payment links below." data-bn="এই অ্যামাউন্ট নিচের UPI পেমেন্ট লিংকে ব্যবহার হবে।">This amount is used in the UPI payment links below.</p>
     </div>
 
-    <!-- STEP 2 & 3 -->
     <div class="pay-wrap">
       <div class="qr-card reveal">
         <div class="pay-step-label">
@@ -1121,7 +1101,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
           <span data-en="Pay via UPI" data-bn="UPI-তে পেমেন্ট করুন">Pay via UPI</span>
         </div>
         <div class="qr-frame">
-          <img src="qr.png" alt="UPI QR — scan to pay" loading="lazy"
+          <img src="qr.jpg" alt="UPI QR — scan to pay" loading="lazy"
                onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
           <div class="qr-fallback">
             <span data-en="QR not found. Use the UPI ID below." data-bn="QR পাওয়া যায়নি। নিচের UPI ID ব্যবহার করুন।">QR not found. Use the UPI ID below.</span>
@@ -1165,7 +1145,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
           <div class="after-step"><span class="n">1</span><span class="t" data-en="Take a screenshot of the payment confirmation." data-bn="পেমেন্ট কনফার্মেশনের স্ক্রিনশট নিন।">Take a screenshot of the payment confirmation.</span></div>
           <div class="after-step"><span class="n">2</span><span class="t" data-en="Send it to <b>Telegram @The_Xesis</b> OR email <b>wbexams@proton.me</b>." data-bn="পাঠান <b>Telegram @The_Xesis</b> অথবা ইমেল <b>wbexams@proton.me</b>-এ।">Send it to <b>Telegram @The_Xesis</b> OR email <b>wbexams@proton.me</b>.</span></div>
           <div class="after-step"><span class="n">3</span><span class="t" data-en="We verify and send the <b>PDF password</b> within 5 minutes." data-bn="আমরা যাচাই করে ৫ মিনিটের মধ্যে <b>PDF পাসওয়ার্ড</b> পাঠাই।">We verify and send the <b>PDF password</b> within 5 minutes.</span></div>
-          <div class="after-step"><span class="n">4</span><span class="t" data-en="Download the ZIP from the next section and unlock it with the password." data-bn="পরের সেকশন থেকে ZIP ডাউনলোড করে পাসওয়ার্ড দিয়ে খুলুন।">Download the ZIP from the next section and unlock it with the password.</span></div>
+          <div class="after-step"><span class="n">4</span><span class="t" data-en="Download the PDF from the Download section and unlock it with the password." data-bn="ডাউনলোড সেকশন থেকে PDF ডাউনলোড করে পাসওয়ার্ড দিয়ে খুলুন।">Download the PDF from the Download section and unlock it with the password.</span></div>
         </div>
         <div class="after-contacts">
           <a class="after-contact tg" href="https://t.me/The_Xesis" target="_blank" rel="noopener">
@@ -1182,49 +1162,69 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- DOWNLOAD / PASSWORD SECTION -->
 <section class="section" id="drive">
   <div class="container">
     <div class="drive-card reveal">
       <div class="drive-grid">
         <div>
           <span class="offer-tag">🔐 <span data-en="Password-protected PDF" data-bn="পাসওয়ার্ড-সুরক্ষিত PDF">Password-protected PDF</span></span>
-          <h2 data-en="Download the pack — unlock with the password" data-bn="প্যাক ডাউনলোড করুন — পাসওয়ার্ড দিয়ে খুলুন">Download the pack — unlock with the password</h2>
-          <p data-en="The full PDF (suggestion questions + answers, 100% common) is uploaded as a password-protected file. After payment, we send the password to your Telegram or email." data-bn="সম্পূর্ণ PDF (সাজেশনের প্রশ্ন ও উত্তর, ১০০% কমন) পাসওয়ার্ড-সুরক্ষিত ফাইল হিসেবে আপলোড করা আছে। পেমেন্টের পর আপনার Telegram বা ইমেলে পাসওয়ার্ড পাঠাই।">The full PDF (suggestion questions + answers, <b>100% common</b>) is uploaded as a password-protected file. After payment, we send the password to your Telegram or email.</p>
+          <h2 data-en="Download each subject — unlock with the password" data-bn="প্রতিটি বিষয় ডাউনলোড করুন — পাসওয়ার্ড দিয়ে খুলুন">Download each subject — unlock with the password</h2>
+          <p data-en="Suggestion questions + answers (100% common) for each subject is uploaded as a password-protected PDF on Google Drive. Click to download, then message @The_Xesis on Telegram for the password." data-bn="প্রতিটি বিষয়ের সাজেশনের প্রশ্ন ও উত্তর (১০০% কমন) Google Drive-এ পাসওয়ার্ড-সুরক্ষিত PDF হিসেবে আপলোড করা আছে। ডাউনলোড করতে ক্লিক করুন, তারপর পাসওয়ার্ডের জন্য @The_Xesis-কে Telegram-এ মেসেজ করুন।">Suggestion questions + answers (<b>100% common</b>) for each subject is uploaded as a password-protected PDF on Google Drive. Click to download, then message @The_Xesis on Telegram for the password.</p>
           <ul class="drive-perks">
-            <li><span class="chk">✓</span><span data-en="Download the ZIP from the link below" data-bn="নিচের লিংক থেকে ZIP ডাউনলোড করুন">Download the ZIP from the link below</span></li>
-            <li><span class="chk">✓</span><span data-en="Password sent via Telegram / email after payment" data-bn="পেমেন্টের পর Telegram / ইমেলে পাসওয়ার্ড">Password sent via Telegram / email after payment</span></li>
+            <li><span class="chk">✓</span><span data-en="Download each subject separately from Google Drive" data-bn="প্রতিটি বিষয় আলাদাভাবে Google Drive থেকে ডাউনলোড করুন">Download each subject separately from Google Drive</span></li>
+            <li><span class="chk">✓</span><span data-en="Password sent via Telegram after payment" data-bn="পেমেন্টের পর Telegram-এ পাসওয়ার্ড">Password sent via Telegram after payment</span></li>
             <li><span class="chk">✓</span><span data-en="100% common — Q + A" data-bn="১০০% কমন — প্রশ্ন ও উত্তর">100% common — Q + A</span></li>
             <li><span class="chk">✓</span><span data-en="t &amp; C applicable" data-bn="t &amp; C প্রযোজ্য">t &amp; C applicable</span></li>
           </ul>
           <div class="drive-actions">
-            <a href="pdf/suggestions.zip" download class="btn btn-tg btn-lg">
-              <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#icDownload"/></svg>
-              <span data-en="Download PDF (locked)" data-bn="PDF ডাউনলোড (লক করা)">Download PDF (locked)</span>
-            </a>
-            <a href="https://t.me/The_Xesis" target="_blank" rel="noopener" class="btn btn-onDark btn-lg">
+            <a href="https://t.me/The_Xesis" target="_blank" rel="noopener" class="btn btn-tg btn-lg">
               <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#icTg"/></svg>
               <span data-en="Ask for password" data-bn="পাসওয়ার্ড চান">Ask for password</span>
             </a>
           </div>
         </div>
-        <div class="drive-mock">
-          <div class="dm-head">
-            <div class="dm-ico">📁</div>
-            <div>
-              <b>WB Exam Suggestion — 5th Sem</b>
-              <small data-en="Password-protected ZIP" data-bn="পাসওয়ার্ড-সুরক্ষিত ZIP">Password-protected ZIP</small>
+
+        <div class="drive-subjects">
+          <div class="drive-subject">
+            <div class="ds-head">
+              <div class="ds-ico">📄</div>
+              <div class="ds-info">
+                <b>Bengali.pdf</b>
+                <small data-en="Password-protected" data-bn="পাসওয়ার্ড-সুরক্ষিত">Password-protected</small>
+              </div>
             </div>
+            <button type="button" class="ds-btn" data-drive="bengali">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icDownload"/></svg>
+              <span data-en="Download from Drive" data-bn="Drive থেকে ডাউনলোড">Download from Drive</span>
+            </button>
           </div>
-          <div class="dm-folders">
-            <div class="dm-folder"><span class="dm-fico">📄</span><b>Bengali.pdf</b><small>locked</small></div>
-            <div class="dm-folder"><span class="dm-fico">📄</span><b>Education.pdf</b><small>locked</small></div>
-            <div class="dm-folder"><span class="dm-fico">📄</span><b>History.pdf</b><small>locked</small></div>
-            <div class="dm-folder"><span class="dm-fico">📄</span><b>Revision Notes.pdf</b><small>locked</small></div>
+
+          <div class="drive-subject">
+            <div class="ds-head">
+              <div class="ds-ico">📄</div>
+              <div class="ds-info">
+                <b>Education.pdf</b>
+                <small data-en="Password-protected" data-bn="পাসওয়ার্ড-সুরক্ষিত">Password-protected</small>
+              </div>
+            </div>
+            <button type="button" class="ds-btn" data-drive="education">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icDownload"/></svg>
+              <span data-en="Download from Drive" data-bn="Drive থেকে ডাউনলোড">Download from Drive</span>
+            </button>
           </div>
-          <div class="dm-locked">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icLock"/></svg>
-            <span data-en="Password sent after payment via Telegram / email" data-bn="পেমেন্টের পর Telegram / ইমেলে পাসওয়ার্ড">Password sent after payment via Telegram / email</span>
+
+          <div class="drive-subject">
+            <div class="ds-head">
+              <div class="ds-ico">📄</div>
+              <div class="ds-info">
+                <b>History.pdf</b>
+                <small data-en="Password-protected" data-bn="পাসওয়ার্ড-সুরক্ষিত">Password-protected</small>
+              </div>
+            </div>
+            <button type="button" class="ds-btn" data-drive="history">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icDownload"/></svg>
+              <span data-en="Download from Drive" data-bn="Drive থেকে ডাউনলোড">Download from Drive</span>
+            </button>
           </div>
         </div>
       </div>
@@ -1232,7 +1232,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- STEPS -->
 <section class="section bg-paper" id="how">
   <div class="container">
     <div class="center reveal">
@@ -1259,13 +1258,12 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
       <div class="step reveal d3">
         <div class="step-num">4</div>
         <h4 data-en="Download &amp; unlock" data-bn="ডাউনলোড ও আনলক">Download &amp; unlock</h4>
-        <p data-en="We send the password. Download the ZIP and unlock it." data-bn="আমরা পাসওয়ার্ড পাঠাই। ZIP ডাউনলোড করে পাসওয়ার্ড দিয়ে খুলুন।">We send the password. Download the ZIP and unlock it.</p>
+        <p data-en="We send the password. Download the PDF from Drive and unlock it." data-bn="আমরা পাসওয়ার্ড পাঠাই। Drive থেকে PDF ডাউনলোড করে পাসওয়ার্ড দিয়ে খুলুন।">We send the password. Download the PDF from Drive and unlock it.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ORDER FORM -->
 <section class="section" id="order">
   <div class="container">
     <div class="center reveal">
@@ -1338,7 +1336,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
 <section class="section bg-paper">
   <div class="container">
     <div class="center reveal">
@@ -1374,7 +1371,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- FAQ -->
 <section class="section" id="faq">
   <div class="container">
     <div class="center reveal">
@@ -1401,14 +1397,14 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
           <span data-en="How do I get the PDF?" data-bn="PDF কীভাবে পাব?">How do I get the PDF?</span>
           <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icPlus"/></svg></span>
         </button>
-        <div class="faq-a"><p data-en="After payment, send the screenshot to Telegram @The_Xesis or email wbexams@proton.me. We send the password within 5 minutes. Download the ZIP and unlock it." data-bn="পেমেন্টের পর স্ক্রিনশট Telegram @The_Xesis বা ইমেল wbexams@proton.me-এ পাঠান। ৫ মিনিটের মধ্যে পাসওয়ার্ড পাঠাই। ZIP ডাউনলোড করে পাসওয়ার্ড দিয়ে খুলুন।">After payment, send the screenshot to Telegram @The_Xesis or email wbexams@proton.me. We send the password within 5 minutes. Download the ZIP and unlock it.</p></div>
+        <div class="faq-a"><p data-en="Download each subject separately from the Download section (Google Drive links). After payment, message @The_Xesis on Telegram for the password." data-bn="ডাউনলোড সেকশন থেকে প্রতিটি বিষয় আলাদাভাবে ডাউনলোড করুন (Google Drive লিংক)। পেমেন্টের পর @The_Xesis-কে Telegram-এ মেসেজ করুন পাসওয়ার্ডের জন্য।">Download each subject separately from the Download section (Google Drive links). After payment, message @The_Xesis on Telegram for the password.</p></div>
       </div>
       <div class="faq-item reveal">
         <button class="faq-q" type="button">
           <span data-en="Is the PDF password-protected?" data-bn="PDF কি পাসওয়ার্ড-সুরক্ষিত?">Is the PDF password-protected?</span>
           <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icPlus"/></svg></span>
         </button>
-        <div class="faq-a"><p data-en="Yes. The full ZIP is password-protected. You get the password after payment." data-bn="হ্যাঁ। সম্পূর্ণ ZIP পাসওয়ার্ড-সুরক্ষিত। পেমেন্টের পর পাসওয়ার্ড পান।">Yes. The full ZIP is password-protected. You get the password after payment.</p></div>
+        <div class="faq-a"><p data-en="Yes. Each subject's PDF on Google Drive is password-protected. You get the password after payment via Telegram." data-bn="হ্যাঁ। Google Drive-এ প্রতিটি বিষয়ের PDF পাসওয়ার্ড-সুরক্ষিত। পেমেন্টের পর Telegram-এ পাসওয়ার্ড পান।">Yes. Each subject's PDF on Google Drive is password-protected. You get the password after payment via Telegram.</p></div>
       </div>
       <div class="faq-item reveal">
         <button class="faq-q" type="button">
@@ -1428,12 +1424,11 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- CTA -->
 <section class="section-tight">
   <div class="container">
     <div class="cta reveal">
       <h2 data-en="Exam in 3 days? Get your suggestion now." data-bn="পরীক্ষা ৩ দিন পরেই? এখনই সাজেশন নিন।">Exam in 3 days? Get your suggestion now.</h2>
-      <p data-en="100% common Q + A. ₹100 combo. Password-protected PDF after payment. t &amp; C applicable." data-bn="১০০% কমন প্রশ্ন-উত্তর। ₹১০০ কম্বো। পেমেন্টের পর পাসওয়ার্ড-সুরক্ষিত PDF। t &amp; C প্রযোজ্য।">100% common Q + A. ₹100 combo. Password-protected PDF after payment. <span class="tnc">t &amp; C applicable.</span></p>
+      <p data-en="100% common Q + A. ₹100 combo. Password-protected PDF on Google Drive after payment. t &amp; C applicable." data-bn="১০০% কমন প্রশ্ন-উত্তর। ₹১০০ কম্বো। পেমেন্টের পর Google Drive-এ পাসওয়ার্ড-সুরক্ষিত PDF। t &amp; C প্রযোজ্য।">100% common Q + A. ₹100 combo. Password-protected PDF on Google Drive after payment. <span class="tnc">t &amp; C applicable.</span></p>
       <div class="cta-btns">
         <a href="#pay" class="btn btn-gold btn-lg" data-en="Pay ₹100 →" data-bn="₹১০০ পেমেন্ট →">Pay ₹100 →</a>
         <a href="https://t.me/The_Xesis" target="_blank" rel="noopener" class="btn btn-onDark btn-lg"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#icTg"/></svg><span data-en="Message on Telegram" data-bn="Telegram-এ মেসেজ">Message on Telegram</span></a>
@@ -1442,7 +1437,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="f-grid">
@@ -1487,7 +1481,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   </div>
 </footer>
 
-<!-- DIRECT TELEGRAM FAB (no chatbot panel) -->
 <div class="chat-widget" id="chatWidget">
   <a class="chat-fab" href="https://t.me/The_Xesis" target="_blank" rel="noopener" aria-label="Chat on Telegram">
     <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><use href="#icTg"/></svg>
@@ -1500,7 +1493,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   'use strict';
 
   /* ═══════════════════════════════════════════════════════════
-     CONFIG
+     CONFIG  ← update these for your site
      ═══════════════════════════════════════════════════════════ */
   var CFG = {
     telegram    : 'The_Xesis',
@@ -1508,7 +1501,13 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
     upiId       : 'ratnayt07@okicici',
     payeeName   : 'WB Exam Suggestion',
     singlePrice : 50,
-    comboPrice  : 100
+    comboPrice  : 100,
+    /* ── Google Drive download links (one per subject) ── */
+    drive: {
+      bengali   : 'https://drive.google.com/bengali/sahfdggsad',
+      education : 'https://drive.google.com/education/asdghfg',
+      history   : 'https://drive.google.com/history/agshgkj'
+    }
   };
 
   var TG_HOME = 'https://t.me/' + CFG.telegram;
@@ -1534,14 +1533,11 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
     toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, ms || 2400);
   }
 
-  /* ═══════════════════════════════════════════════════════════
-     YEAR
-     ═══════════════════════════════════════════════════════════ */
   var yearEl = $('#year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ═══════════════════════════════════════════════════════════
-     NAV SHADOW (passive for smooth mobile scroll)
+     NAV SHADOW
      ═══════════════════════════════════════════════════════════ */
   var navbar = $('#navbar');
   if (navbar) {
@@ -1575,7 +1571,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
 
   /* ═══════════════════════════════════════════════════════════
-     LANGUAGE SWITCH (default English, Bengali optional)
+     LANGUAGE SWITCH (English default, Bengali optional)
      ═══════════════════════════════════════════════════════════ */
   var langSwitch = $('#langSwitch');
   var META = {
@@ -1682,9 +1678,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
         navigator.clipboard.writeText(text).then(done).catch(function () {
           fallbackCopy(text); done();
         });
-      } else {
-        fallbackCopy(text); done();
-      }
+      } else { fallbackCopy(text); done(); }
     });
   }
   function fallbackCopy(text) {
@@ -1696,7 +1690,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   }
 
   /* ═══════════════════════════════════════════════════════════
-     SHARED SUBJECT STATE — synced across payment + order forms
+     SHARED SUBJECT STATE
      ═══════════════════════════════════════════════════════════ */
   var allPicks = $$('.pick input[type="checkbox"]');
 
@@ -1748,10 +1742,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   /* ═══════════════════════════════════════════════════════════
      UPI DEEP LINKS
      ═══════════════════════════════════════════════════════════ */
-  function currentTotal() {
-    var res = updateAllTotals();
-    return res.total;
-  }
+  function currentTotal() { return updateAllTotals().total; }
 
   function buildUpiParams(amount) {
     return [
@@ -1781,7 +1772,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
       default:        url = 'upi://pay?' + params;
     }
 
-    /* Fallback to generic UPI after 1.4s if the app didn't open */
     var fallbackTimer = setTimeout(function () {
       if (app !== 'upi') window.location.href = 'upi://pay?' + params;
     }, 1400);
@@ -1792,8 +1782,68 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   }
 
   $$('#payApps .pay-app').forEach(function (btn) {
+    btn.addEventListener('click', function () { payViaUpi(btn.dataset.app); });
+  });
+
+  /* ═══════════════════════════════════════════════════════════
+     DRIVE DOWNLOAD + TELEGRAM PROMPT
+     ═══════════════════════════════════════════════════════════ */
+  function showTgPrompt(subject) {
+    var names = { bengali: 'Bengali', education: 'Education', history: 'History' };
+    var name = names[subject] || subject;
+
+    var msg = 'Hi, I just downloaded the ' + name + ' PDF. Please send me the password.';
+    var tgUrl = TG_SEND(msg);
+
+    var existing = document.getElementById('tgPrompt');
+    if (existing) existing.remove();
+
+    var el = document.createElement('div');
+    el.id = 'tgPrompt';
+    el.className = 'tg-prompt';
+    el.innerHTML =
+      '<div class="tg-prompt-inner">' +
+        '<div class="tg-prompt-ico">🔒</div>' +
+        '<div class="tg-prompt-txt">' +
+          '<b>Downloaded ' + name + '.pdf?</b>' +
+          '<small>Message @The_Xesis on Telegram for the password.</small>' +
+        '</div>' +
+        '<a href="' + tgUrl + '" target="_blank" rel="noopener" class="tg-prompt-btn">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icTg"/></svg>' +
+          'Telegram →' +
+        '</a>' +
+        '<button class="tg-prompt-close" type="button" aria-label="Close">×</button>' +
+      '</div>';
+    document.body.appendChild(el);
+    requestAnimationFrame(function () { el.classList.add('show'); });
+
+    el.querySelector('.tg-prompt-close').addEventListener('click', function () {
+      el.classList.remove('show');
+      setTimeout(function () { el.remove(); }, 400);
+    });
+
+    /* Auto-hide after 30s */
+    setTimeout(function () {
+      if (el.parentNode) {
+        el.classList.remove('show');
+        setTimeout(function () { el.remove(); }, 400);
+      }
+    }, 30000);
+  }
+
+  $$('.ds-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      payViaUpi(btn.dataset.app);
+      var key = btn.dataset.drive;
+      var url = CFG.drive[key];
+      if (!url) {
+        toast('Download link not configured for ' + key);
+        return;
+      }
+      window.open(url, '_blank', 'noopener');
+      toast(document.documentElement.lang === 'bn'
+        ? 'Drive খোলা হচ্ছে… পাসওয়ার্ডের জন্য Telegram-এ মেসেজ করুন'
+        : 'Drive opening… message Telegram for the password');
+      setTimeout(function () { showTgPrompt(key); }, 500);
     });
   });
 
@@ -1849,7 +1899,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   if (btnTg) btnTg.addEventListener('click', function (e) { e.preventDefault(); submitOrder(); });
   if (form)  form.addEventListener('submit', function (e) { e.preventDefault(); submitOrder(); });
 
-  /* Subject card "Order" → preselect subject */
   $$('.subject .subject-foot .btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var card  = btn.closest('.subject');
@@ -1859,7 +1908,6 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
       allPicks.forEach(function (i) {
         var sub = (i.dataset.subject || '').toLowerCase();
         if (sub && (sub.indexOf(name) !== -1 || name.indexOf(sub) !== -1)) {
-          syncPick(i.checked ? i : Object.assign(i, { checked: true }));
           i.checked = true;
           syncPick(i);
         }
@@ -1883,12 +1931,12 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
         '========================================================\n\n' +
         qs.join('\n\n') +
         '\n\n---\nWant the full PDF (suggestion questions + answers, 100% common)?\n' +
-        'The full pack is a password-protected PDF (₹100).\n\n' +
+        'Each subject is a password-protected PDF on Google Drive (₹100 for all).\n\n' +
         'How to get it:\n' +
         '1. Pay via UPI (PhonePe / G Pay / Paytm) on wbexams.github.io\n' +
-        '2. Send the payment screenshot to Telegram @The_Xesis OR email wbexams@proton.me\n' +
-        '3. We send the PDF password within 5 minutes\n' +
-        '4. Download the ZIP from the Download section and unlock it\n\n' +
+        '2. Download each subject from the Download section on Google Drive\n' +
+        '3. Message @The_Xesis on Telegram for the password\n' +
+        '4. Unlock the PDF with the password\n\n' +
         'Telegram: @The_Xesis\n' +
         'Email:    wbexams@proton.me\n' +
         'Website:  wbexams.github.io\n';
@@ -1938,7 +1986,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
   }
 
   /* ═══════════════════════════════════════════════════════════
-     SMOOTH ANCHOR (with offset for sticky nav)
+     SMOOTH ANCHOR
      ═══════════════════════════════════════════════════════════ */
   $$('a[href^="#"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
@@ -1954,7 +2002,7 @@ footer ul a:hover{color:#ffd977;transform:translateX(3px)}
     });
   });
 
-  console.log('%cWB Exam Suggestion ✦ ready (mobile-optimized)', 'color:#1d4ed8;font-weight:700');
+  console.log('%cWB Exam Suggestion ✦ ready', 'color:#1d4ed8;font-weight:700');
 })();
 </script>
 </body>
